@@ -36,4 +36,4 @@ The rollDice() function is the event handler for the click event of the roll but
 
 The holdTurn() function is the event handler for the hold button. It starts by declaring a score variable followed by getting the total value from the total textbox. Then an if statement is used to check which player's turn it is by checking the nodeValue of the span element with the current id. If it is player 1 then get the textbox object for score 1 and store it in the score variable, otherwise store the textbox object for score 2 in the score variable. Then, new score value of the textbox object is set by the value of the score textbox object plus the total value. Finally, if the score value is greater than or equal to 100 that player wins otherwise the game continues by calling the changePlayer() function.
 
-The window.onload event handler attaches the event handles to the click events.
+The window.onload event handler attaches the event handlers to the click events.
